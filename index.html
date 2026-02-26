@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sports App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏆 Sports App</h1>
+    </header>
+
+    <nav>
+        <button onclick="showSection('matches')">Live Matches</button>
+        <button onclick="showSection('news')">News</button>
+        <button onclick="showSection('points')">Points Table</button>
+    </nav>
+
+    <section id="matches" class="content">
+        <h2>Live Matches</h2>
+        <div id="matchList"></div>
+    </section>
+
+    <section id="news" class="content hidden">
+        <h2>Sports News</h2>
+        <div id="newsList"></div>
+    </section>
+
+    <section id="points" class="content hidden">
+        <h2>Points Table</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Team</th>
+                    <th>Matches</th>
+                    <th>Points</th>
+                </tr>
+            </thead>
+            <tbody id="pointsTable"></tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
